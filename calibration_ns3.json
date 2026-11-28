@@ -1,0 +1,12 @@
+{
+ "M/M/1 model": {
+  "log_corr": 0.11284186778308354,
+  "median_ape_pct": 89.50141381757739,
+  "n": 449
+ },
+ "FedGAT (trained on flow-level sim only)": {
+  "log_corr": 0.9144146264721396,
+  "median_ape_pct": 110.52549645803771,
+  "n": 449
+ }
+}
